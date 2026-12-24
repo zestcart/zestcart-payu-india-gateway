@@ -1,0 +1,152 @@
+{
+	"_locales": [
+		"fr_FR",
+		"es_ES",
+		"ru_RU",
+		"ar"
+	],
+	"ZestCart PayU India": {
+		"fr_FR": "ZestCart PayU India",
+		"es_ES": "ZestCart PayU India",
+		"ru_RU": "ZestCart PayU India",
+		"ar": "ZestCart PayU India"
+	},
+	"Take payments in India with PayU: UPI, cards, net banking, wallets and EMI, on PayU’s secure payment page.": {
+		"fr_FR": "Encaissez des paiements en Inde avec PayU : UPI, cartes, net banking, portefeuilles et EMI, sur la page de paiement sécurisée de PayU.",
+		"es_ES": "Cobra en la India con PayU: UPI, tarjetas, banca en línea, monederos y EMI, en la página de pago segura de PayU.",
+		"ru_RU": "Приём платежей в Индии через PayU: UPI, карты, интернет-банкинг, кошельки и рассрочка (EMI) — на защищённой странице оплаты PayU.",
+		"ar": "استقبل المدفوعات في الهند عبر PayU: ‏UPI والبطاقات والخدمات المصرفية عبر الإنترنت والمحافظ والتقسيط (EMI)، على صفحة الدفع الآمنة من PayU."
+	},
+	"ZestCart": {
+		"fr_FR": "ZestCart",
+		"es_ES": "ZestCart",
+		"ru_RU": "ZestCart",
+		"ar": "ZestCart"
+	},
+	"https://zestcart.io": {
+		"fr_FR": "https://zestcart.io",
+		"es_ES": "https://zestcart.io",
+		"ru_RU": "https://zestcart.io",
+		"ar": "https://zestcart.io"
+	},
+	"PayU": {
+		"fr_FR": "PayU",
+		"es_ES": "PayU",
+		"ru_RU": "PayU",
+		"ar": "PayU"
+	},
+	"Pay by UPI, card, net banking, wallet or EMI on PayU’s secure page.": {
+		"fr_FR": "Payez par UPI, carte, net banking, portefeuille ou EMI sur la page sécurisée de PayU.",
+		"es_ES": "Paga con UPI, tarjeta, banca en línea, monedero o EMI en la página segura de PayU.",
+		"ru_RU": "Оплата через UPI, картой, интернет-банкингом, кошельком или в рассрочку (EMI) на защищённой странице PayU.",
+		"ar": "ادفع عبر UPI أو البطاقة أو الخدمات المصرفية عبر الإنترنت أو المحفظة أو بالتقسيط على صفحة PayU الآمنة."
+	},
+	"Environment": {
+		"fr_FR": "Environnement",
+		"es_ES": "Entorno",
+		"ru_RU": "Среда",
+		"ar": "البيئة"
+	},
+	"Test (no real money)": {
+		"fr_FR": "Test (sans argent réel)",
+		"es_ES": "Prueba (sin dinero real)",
+		"ru_RU": "Тест (без реальных денег)",
+		"ar": "اختبار (بدون أموال حقيقية)"
+	},
+	"Live (real payments)": {
+		"fr_FR": "Production (paiements réels)",
+		"es_ES": "Real (pagos reales)",
+		"ru_RU": "Боевой режим (реальные платежи)",
+		"ar": "مباشر (مدفوعات حقيقية)"
+	},
+	"Merchant key": {
+		"fr_FR": "Clé marchand",
+		"es_ES": "Clave de comercio",
+		"ru_RU": "Ключ мерчанта",
+		"ar": "مفتاح التاجر"
+	},
+	"PayU dashboard → Developers → API keys (Key and Salt). Test and live keys differ.": {
+		"fr_FR": "Tableau de bord PayU → Developers → API keys (Key et Salt). Les clés de test et de production diffèrent.",
+		"es_ES": "Panel de PayU → Developers → API keys (Key y Salt). Las claves de prueba y reales son distintas.",
+		"ru_RU": "Личный кабинет PayU → Developers → API keys (Key и Salt). Тестовые и боевые ключи различаются.",
+		"ar": "لوحة تحكم PayU ← Developers ← API keys ‏(Key وSalt). تختلف مفاتيح الاختبار عن المفاتيح المباشرة."
+	},
+	"Salt (v1)": {
+		"fr_FR": "Salt (v1)",
+		"es_ES": "Salt (v1)",
+		"ru_RU": "Salt (v1)",
+		"ar": "Salt ‏(v1)"
+	},
+	"Signs every request and checks PayU’s answers. Never share it.": {
+		"fr_FR": "Signe chaque requête et vérifie les réponses de PayU. Ne le partagez jamais.",
+		"es_ES": "Firma cada solicitud y verifica las respuestas de PayU. No lo compartas nunca.",
+		"ru_RU": "Подписывает каждый запрос и проверяет ответы PayU. Никому его не передавайте.",
+		"ar": "يوقّع كل طلب ويتحقق من ردود PayU. لا تشاركه أبدًا."
+	},
+	"PayU transaction %s started.": {
+		"fr_FR": "PayU : paiement %s créé.",
+		"es_ES": "PayU: pago %s creado.",
+		"ru_RU": "PayU: создан платёж %s.",
+		"ar": "PayU: تم إنشاء الدفع %s."
+	},
+	"No PayU payment id is recorded for this order. Refund it from the PayU dashboard.": {
+		"fr_FR": "Aucun paiement PayU n’est enregistré pour cette commande. Remboursez-la depuis le tableau de bord PayU.",
+		"es_ES": "No hay ningún pago de PayU registrado para este pedido. Reembólsalo desde el panel de PayU.",
+		"ru_RU": "Для этого заказа не найден платёж PayU. Оформите возврат в личном кабинете PayU.",
+		"ar": "لا يوجد دفع عبر PayU مسجّل لهذا الطلب. قم بالاسترداد من لوحة تحكم PayU."
+	},
+	"PayU refused the refund: %s": {
+		"fr_FR": "PayU a refusé le remboursement : %s",
+		"es_ES": "PayU rechazó el reembolso: %s",
+		"ru_RU": "PayU отклонил возврат: %s",
+		"ar": "رفض PayU الاسترداد: %s"
+	},
+	"PayU transaction %s succeeded, but the amount doesn’t match this order. It was not applied; check it in the PayU dashboard.": {
+		"fr_FR": "PayU : le paiement %s a abouti, mais le montant ne correspond pas à cette commande. Il n’a pas été appliqué ; vérifiez-le dans le tableau de bord PayU.",
+		"es_ES": "PayU: el pago %s se completó, pero el importe no coincide con este pedido. No se ha aplicado; revísalo en el panel de PayU.",
+		"ru_RU": "PayU: платёж %s прошёл, но сумма не совпадает с заказом. Он не применён; проверьте его в личном кабинете PayU.",
+		"ar": "PayU: اكتمل الدفع %s، لكن المبلغ لا يطابق هذا الطلب. لم يتم تطبيقه؛ تحقّق منه في لوحة تحكم PayU."
+	},
+	"Couldn’t reach PayU. Please try again.": {
+		"fr_FR": "Impossible de joindre PayU. Veuillez réessayer.",
+		"es_ES": "No se pudo conectar con PayU. Inténtalo de nuevo.",
+		"ru_RU": "Не удалось связаться с PayU. Попробуйте ещё раз.",
+		"ar": "تعذّر الاتصال بـ PayU. يُرجى المحاولة مرة أخرى."
+	},
+	"Order %s": {
+		"fr_FR": "Commande %s",
+		"es_ES": "Pedido %s",
+		"ru_RU": "Заказ %s",
+		"ar": "الطلب %s"
+	},
+	"Customer": {
+		"fr_FR": "Client",
+		"es_ES": "Cliente",
+		"ru_RU": "Покупатель",
+		"ar": "العميل"
+	},
+	"Redirecting to PayU…": {
+		"fr_FR": "Redirection vers PayU…",
+		"es_ES": "Redirigiendo a PayU…",
+		"ru_RU": "Переход в PayU…",
+		"ar": "جارٍ التحويل إلى PayU…"
+	},
+	"Taking you to PayU to pay…": {
+		"fr_FR": "Nous vous redirigeons vers PayU pour payer…",
+		"es_ES": "Te llevamos a PayU para pagar…",
+		"ru_RU": "Переходим в PayU для оплаты…",
+		"ar": "ننقلك إلى PayU لإتمام الدفع…"
+	},
+	"Continue to PayU": {
+		"fr_FR": "Continuer vers PayU",
+		"es_ES": "Continuar a PayU",
+		"ru_RU": "Перейти в PayU",
+		"ar": "المتابعة إلى PayU"
+	},
+	"PayU India": {
+		"fr_FR": "PayU India",
+		"es_ES": "PayU India",
+		"ru_RU": "PayU India",
+		"ar": "PayU India"
+	}
+}

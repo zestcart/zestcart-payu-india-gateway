@@ -1,0 +1,19 @@
+{
+	"manifest": 1,
+	"slug": "payu-india-gateway",
+	"name": "PayU India",
+	"version": "1.0.1",
+	"description": "Take payments in India with PayU: UPI, cards, net banking, wallets and EMI, on PayU’s secure payment page.",
+	"author": "ZestCart",
+	"author_url": "https://zestcart.io",
+	"text_domain": "payu-india-gateway",
+	"requires": {
+		"zestcart": "0.1",
+		"php": "8.1",
+		"wp": "6.7"
+	},
+	"bootstrap": "src/bootstrap.php",
+	"permissions": [
+		"payments"
+	]
+}

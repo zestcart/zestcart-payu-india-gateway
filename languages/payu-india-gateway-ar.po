@@ -1,0 +1,118 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: PayU India 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"X-Domain: payu-india-gateway\n"
+
+#. Plugin Name of the plugin
+#: payu-india-gateway.php
+msgid "ZestCart PayU India"
+msgstr "ZestCart PayU India"
+
+#. Description of the plugin
+#: payu-india-gateway.php
+#: src/manifest-strings.php:11
+msgid "Take payments in India with PayU: UPI, cards, net banking, wallets and EMI, on PayU’s secure payment page."
+msgstr "استقبل المدفوعات في الهند عبر PayU: ‏UPI والبطاقات والخدمات المصرفية عبر الإنترنت والمحافظ والتقسيط (EMI)، على صفحة الدفع الآمنة من PayU."
+
+#. Author of the plugin
+#: payu-india-gateway.php
+msgid "ZestCart"
+msgstr "ZestCart"
+
+#. Author URI of the plugin
+#: payu-india-gateway.php
+msgid "https://zestcart.io"
+msgstr "https://zestcart.io"
+
+#: src/class-payu-india-gateway.php:50
+msgid "PayU"
+msgstr "PayU"
+
+#: src/class-payu-india-gateway.php:57
+msgid "Pay by UPI, card, net banking, wallet or EMI on PayU’s secure page."
+msgstr "ادفع عبر UPI أو البطاقة أو الخدمات المصرفية عبر الإنترنت أو المحفظة أو بالتقسيط على صفحة PayU الآمنة."
+
+#: src/class-payu-india-gateway.php:69
+msgid "Environment"
+msgstr "البيئة"
+
+#: src/class-payu-india-gateway.php:72
+msgid "Test (no real money)"
+msgstr "اختبار (بدون أموال حقيقية)"
+
+#: src/class-payu-india-gateway.php:73
+msgid "Live (real payments)"
+msgstr "مباشر (مدفوعات حقيقية)"
+
+#: src/class-payu-india-gateway.php:78
+msgid "Merchant key"
+msgstr "مفتاح التاجر"
+
+#: src/class-payu-india-gateway.php:80
+msgid "PayU dashboard → Developers → API keys (Key and Salt). Test and live keys differ."
+msgstr "لوحة تحكم PayU ← Developers ← API keys ‏(Key وSalt). تختلف مفاتيح الاختبار عن المفاتيح المباشرة."
+
+#: src/class-payu-india-gateway.php:84
+msgid "Salt (v1)"
+msgstr "Salt ‏(v1)"
+
+#: src/class-payu-india-gateway.php:86
+msgid "Signs every request and checks PayU’s answers. Never share it."
+msgstr "يوقّع كل طلب ويتحقق من ردود PayU. لا تشاركه أبدًا."
+
+#. translators: %s: PayU transaction id.
+#: src/class-payu-india-gateway.php:139
+#, php-format
+msgid "PayU transaction %s started."
+msgstr "PayU: تم إنشاء الدفع %s."
+
+#: src/class-payu-india-gateway.php:187
+msgid "No PayU payment id is recorded for this order. Refund it from the PayU dashboard."
+msgstr "لا يوجد دفع عبر PayU مسجّل لهذا الطلب. قم بالاسترداد من لوحة تحكم PayU."
+
+#. translators: %s: PayU's message.
+#: src/class-payu-india-gateway.php:205
+#, php-format
+msgid "PayU refused the refund: %s"
+msgstr "رفض PayU الاسترداد: %s"
+
+#. translators: %s: PayU transaction id.
+#: src/class-payu-india-gateway.php:237
+#, php-format
+msgid "PayU transaction %s succeeded, but the amount doesn’t match this order. It was not applied; check it in the PayU dashboard."
+msgstr "PayU: اكتمل الدفع %s، لكن المبلغ لا يطابق هذا الطلب. لم يتم تطبيقه؛ تحقّق منه في لوحة تحكم PayU."
+
+#: src/class-payu-india-gateway.php:273
+msgid "Couldn’t reach PayU. Please try again."
+msgstr "تعذّر الاتصال بـ PayU. يُرجى المحاولة مرة أخرى."
+
+#. translators: %s: order number.
+#: src/class-payu-india-gateway.php:292
+#, php-format
+msgid "Order %s"
+msgstr "الطلب %s"
+
+#: src/class-payu-india-gateway.php:298
+msgid "Customer"
+msgstr "العميل"
+
+#: src/class-payu-india-gateway.php:362
+msgid "Redirecting to PayU…"
+msgstr "جارٍ التحويل إلى PayU…"
+
+#: src/class-payu-india-gateway.php:369
+msgid "Taking you to PayU to pay…"
+msgstr "ننقلك إلى PayU لإتمام الدفع…"
+
+#: src/class-payu-india-gateway.php:369
+msgid "Continue to PayU"
+msgstr "المتابعة إلى PayU"
+
+#: src/manifest-strings.php:10
+msgid "PayU India"
+msgstr "PayU India"
